@@ -18,6 +18,20 @@ npm run preview  # preview the production build locally
 
 ---
 
+## Development Workflow
+
+### Before starting work on any feature
+Read `docs/GAME_DESIGN_LOG.md` for design context — especially entries tagged with
+the area you're touching. Check `docs/adr/` for architectural decisions relevant to
+the code you're changing.
+
+### After shipping
+Run `/document-work` before closing the session. This dispatches two subagents that
+update the game design log and evaluate whether an ADR is needed. **Do not skip this
+step** — the logs are the institutional memory of the project.
+
+---
+
 ## Educational Design
 
 ### Core Thesis

@@ -2,6 +2,7 @@
 
 Append-only record of design and content decisions for the Research Lab Sim.
 Each entry carries tags for grep-based lookup: `grep "\[unlock-logic\]" docs/GAME_DESIGN_LOG.md`
+**Rules:** Never edit or delete past entries. New information gets a new entry. Dates are YYYY-MM-DD (session end date).
 
 Tag vocabulary: `[domain:mental-health]` `[domain:env-health]` `[domain:education]` `[domain:clinical]`
 `[unlock-logic]` `[rep-system]` `[time-pressure]` `[team-hiring]` `[grants]` `[dead-end]`
